@@ -13,5 +13,5 @@
 ## Примеры
 
 1. [Примеры проектов LibGDX + Kotlin](https://github.com/libgdx/libgdx/wiki/Using-libGDX-with-Kotlin#examples-of-libgdx-projects-using-kotlin)
-1. [Стандартные примеры на Java](https://github.com/libgdx/libgdx/wiki/Running-Demos
+1. [Стандартные примеры на Java](https://github.com/libgdx/libgdx/wiki/Running-Demos)
 1. [Libgdx demo - Superjumper](https://github.com/libgdx/libgdx-demo-superjumper)
